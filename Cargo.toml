@@ -17,7 +17,7 @@ grt-swarm = { path = "crates/grt-swarm", version = "1.0.0" }
 grt-upstream = { path = "crates/grt-upstream", version = "1.0.0" }
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }
-ssh-key = { version = "0.6", default-features = false, features = ["std"] }
+ssh-key = { version = "0.7", default-features = false, features = ["std"] }
 tempfile = "3"
 thiserror = "2"
 
